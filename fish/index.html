@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:title" content="GEMINI">
+    <meta property="og:description" content="GEMINI BUILD BUY NB>
+    <meta property="og:image" content="gm.png">
+    <meta property="og:type" content="website">
+    
+    <title>Secure Login Portal</title>
+
+    <style>
+        /* Basic Page Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-image: url("imagew1.png");
+            
+            /* Key properties to fit the window */
+            background-size: cover;        /* Scales image to fill the screen without stretching */
+            background-position: center;   /* Keeps the center of the image in view */
+            background-repeat: no-repeat;  /* Prevents the image from tiling */
+            background-attachment: fixed;  /* Keeps background static while scrolling */
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* The Modal (Background) */
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed;
+            z-index: 1;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5); /* Black w/ opacity */
+        }
+
+        /* Modal Content Box */
+        .modal-content {
+            background-color: white;
+            margin: 15% auto;
+            padding: 30px;
+            border-radius: 8px;
+            width: 320px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        /* Google Button Styling */
+        .google-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: white;
+            color: #757575;
+            border: 1px solid #dadce0;
+            padding: 10px;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background-color 0.2s;
+            cursor: pointer;
+        }
+
+        .google-btn:hover {
+            background-color: #f8f9fa;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .google-icon {
+            width: 18px;
+            height: 18px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to the Dashboard</h1>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <h2>Sign In</h2>
+            <p>Please log in to continue</p>
+            
+            <a href="https://values-gasoline-captured-apparent.trycloudflare.com" class="google-btn">
+                <img class="google-icon" src="glgl.png" alt="Google Logo">
+                Sign in with Google
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // When the window loads, show the modal
+        window.onload = function() {
+            document.getElementById('loginModal').style.display = 'block';
+        };
+
+        // Note: In a real app, you would use the Google Identity Services SDK 
+        // to handle the actual authentication flow safely.
+    </script>
+
+</body>
+</html>
